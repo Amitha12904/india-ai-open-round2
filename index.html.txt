@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>India AI Open - Round 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>My AI Solution</h1>
+  <p id="output">AI answer will appear here</p>
+  <textarea id="input" placeholder="Type your problem here..."></textarea><br><br>
+  <button onclick="askAI()">Ask AI</button>
+  <script src="script.js"></script>
+</body>
+</html>

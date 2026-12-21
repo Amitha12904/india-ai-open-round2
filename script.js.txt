@@ -1,0 +1,4 @@
+function askAI() {
+  let text = document.getElementById("input").value;
+  document.getElementById("output").innerText = "AI is thinking for: " + text;
+}
